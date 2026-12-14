@@ -75,7 +75,7 @@ The analysis showed differences in no-show patterns across specialties, cities, 
 
 It also highlighted patterns in patient engagement, revenue metrics, and doctor utilization.
 
-For detailed findings, charts, and supporting analysis, please refer to the Jupyter Notebook.
+For detailed findings, charts, and supporting analysis, please refer to the Project File `Apollo_No_Show_Analysis_Project.ipynb`.
 
 ## Business Recommendations
 
