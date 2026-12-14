@@ -98,7 +98,7 @@ Based on the analysis, I suggest:
 
 ## Project Files
 
-- `Apollo_No_Show_Analysis.ipynb` – Complete Python analysis, visualizations, and findings.
+- `Apollo_No_Show_Analysis_Project.ipynb` – Complete Python analysis, visualizations, and findings.
 - `README.md` – Project overview and documentation.
 
 ## How to Run
